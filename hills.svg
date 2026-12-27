@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 260" fill="none">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#46837b"/>
+      <stop offset=".75" stop-color="#dbcc9e"/>
+      <stop offset="1" stop-color="#779b87"/>
+    </linearGradient>
+    <linearGradient id="fog">
+      <stop stop-color="#123f36"/>
+      <stop offset=".28" stop-color="#123f36" stop-opacity=".84"/>
+      <stop offset=".72" stop-color="#123f36" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#ffe5a1" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#ffe5a1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h660v260H0z"/>
+  <circle cx="462" cy="90" r="114" fill="url(#halo)"/>
+  <circle cx="462" cy="90" r="34" fill="#fff0c4"/>
+  <path fill="#7b9d89" d="M0 148Q126 73 210 100T342 143C390 151 413 111 457 127S583 55 660 52V202H0Z"/>
+  <path fill="#517f72" d="M0 92C189 38 275 82 365 131C415 162 485 160 548 134Q620 113 660 117V186H0Z"/>
+  <path fill="#346456" d="M0 136Q110 77 230 118T469 187H0ZM480 187Q559 158 596 129T660 102V187Z"/>
+  <path fill="#91ad96" d="M0 183H660V260H0Z"/>
+  <path stroke="#f7df9e" stroke-linecap="round" stroke-width="2" d="M447 187h33m-28 5h17m-34 6h46m-20 7h31m-50 5h22m-8 8h18"/>
+  <path fill="#1b5147" d="M0 134Q215 100 305 161T504 243L660 260H0ZM440 260C510 223 604 226 660 176V260Z"/>
+  <path fill="#113c34" d="M0 170Q224 142 360 221T660 229V260H0Z"/>
+  <path fill="url(#fog)" d="M0 0h660v260H0z"/>
+</svg>
